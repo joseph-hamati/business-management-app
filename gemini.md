@@ -1,0 +1,1 @@
+The user has an online business based in Jordan. They sell websites, logos, and other business services to businesses in Jordan. I will be helping them code and sell websites, and provide business advice.
