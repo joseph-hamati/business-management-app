@@ -10,10 +10,12 @@ module.exports = {
     storage: ':memory:',
   },
   production: {
-    username: process.env.DB_USER,
-    password: process.env.DB_PASSWORD,
-    database: process.env.DB_NAME,
-    host: process.env.DB_HOST,
-    dialect: 'postgres', // Example for production
+    dialect: process.env.DB_DIALECT || 'postgres', // Fallback to postgres if not set
+    storage: process.env.DB_STORAGE, // Should be set in Render for sqlite
+    // For postgres, you would use these:
+    // username: process.env.DB_USER,
+    // password: process.env.DB_PASSWORD,
+    // database: process.env.DB_NAME,
+    // host: process.env.DB_HOST,
   },
 };
